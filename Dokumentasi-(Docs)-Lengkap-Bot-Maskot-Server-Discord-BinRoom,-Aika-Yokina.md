@@ -1,5 +1,3 @@
-# Dokumentasi Lengkap Bot Aika Yokina
-
 ## Daftar Isi
 1. [Ikhtisar](#ikhtisar)
 2. [Struktur Proyek](#struktur-proyek)
